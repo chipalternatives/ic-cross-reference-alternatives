@@ -1,0 +1,63 @@
+# Open-Source IC Cross-Reference & Pin-to-Pin Alternatives List
+
+Maintained by **[ChipAlternatives](https://chipalternatives.com)** — an independent semiconductor sourcing and IC cross-reference desk in Shenzhen, China.
+
+This repository provides a clean, machine-readable CSV dataset (**41 core IC families · 97 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, and Micron**.
+
+> **Full Interactive Search, Detailed Migration Checklists & BOM Quoting:**
+> 👉 [https://chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/)
+
+---
+
+## What Is Included in `ic-cross-reference-list.csv`
+
+- **Original MPN & Manufacturer** (exact orderable part numbers with package/temp suffixes)
+- **Lifecycle Status** (`Active`, `Long Lead Time`, `NRND`, `Obsolete / EOL`, `Automotive AEC-Q100`)
+- **Verified Alternatives** (`Pin-to-Pin Drop-In`, `Functional Equivalent`, `Next-Gen Migration`)
+- **Engineering Notes** (critical pinout, failsafe, speed-grade, or thermal differences to check before substitution)
+- **Direct Reference URLs** to full spec sheets and migration checklists on [ChipAlternatives.com](https://chipalternatives.com)
+
+---
+
+## Featured High-Demand, EOL & Automotive (`-Q1`) Cross-References
+
+| Original MPN | Manufacturer | Package | Lifecycle | Verified Alternatives |
+| :--- | :--- | :--- | :--- | :--- |
+| [`XC7Z020-2CLG400I`](https://chipalternatives.com/part/xc7z020-2clg400i/) | AMD Xilinx | CSPBGA-400 (17x17mm) | Active (Long Lead Time) | `XC7Z020-1CLG400I` (Pin-to-Pin Drop-In), `XC7Z020-2CLG400C` (Pin-to-Pin Drop-In), `XC7Z010-2CLG400I` (Pin-to-Pin Drop-In) |
+| [`XC7Z020-1CLG400C`](https://chipalternatives.com/part/xc7z020-1clg400c/) | AMD Xilinx | CSPBGA-400 (17x17mm) | Active (High Demand) | `XC7Z020-1CLG400I` (Pin-to-Pin Drop-In), `XC7Z020-2CLG400C` (Pin-to-Pin Drop-In) |
+| [`XC7A35T-1FTG256C`](https://chipalternatives.com/part/xc7a35t-1ftg256c/) | AMD Xilinx | FTBGA-256 (17x17mm) | Active (High Demand) | `XC7A35T-1FTG256I` (Pin-to-Pin Drop-In), `XC7A50T-1FTG256C` (Pin-to-Pin Drop-In), `5CEBA4F23C7N` (Functional Equivalent) |
+| [`XCZU7EV-2FFVC1156I`](https://chipalternatives.com/part/xczu7ev-2ffvc1156i/) | AMD Xilinx | FCBGA-1156 (35x35mm) | Active (Long Lead Time) | `XCZU7EV-1FFVC1156I` (Pin-to-Pin Drop-In), `XCZU7EV-2FFVC1156E` (Pin-to-Pin Drop-In) |
+| [`5CEBA4F23C7N`](https://chipalternatives.com/part/5ceba4f23c7n/) | Intel Altera | FBGA-484 (23x23mm) | Active (Long Lead Time) | `5CEBA4F23I7N` (Pin-to-Pin Drop-In), `5CEBA4F23C8N` (Pin-to-Pin Drop-In) |
+| [`S32K144HFT0VLHT`](https://chipalternatives.com/part/s32k144hft0vlht/) | NXP Semiconductors | LQFP-64 (10x10mm) | Automotive AEC-Q100 | `S32K144UAT0VLHT` (Pin-to-Pin Drop-In), `S32K144HFT0VLLT` (Functional Equivalent), `S32K312NHT0VPBST` (Next-Gen Migration) |
+| [`S32K312NHT0VPBST`](https://chipalternatives.com/part/s32k312nht0vpbst/) | NXP Semiconductors | HDQFP-100 | Automotive AEC-Q100 | `S32K314NHT0VPBST` (Pin-to-Pin Drop-In), `S32K311NHT0VPAST` (Functional Equivalent) |
+| [`SAK-TC275TP-64F200N`](https://chipalternatives.com/part/sak-tc275tp-64f200n/) | Infineon Technologies | LQFP-176 | Automotive AEC-Q100 | `SAK-TC275T-64F200N` (Pin-to-Pin Drop-In), `SAK-TC377TP-96F300S` (Next-Gen Migration) |
+| [`STM32F407VGT6`](https://chipalternatives.com/part/stm32f407vgt6/) | STMicroelectronics | LQFP-100 (14x14mm) | Active (High Demand) | `STM32F407VET6` (Pin-to-Pin Drop-In), `GD32F407VGT6` (Pin-to-Pin Drop-In), `STM32F407VGT7` (Pin-to-Pin Drop-In) |
+| [`STM32H743VIT6`](https://chipalternatives.com/part/stm32h743vit6/) | STMicroelectronics | LQFP-100 (14x14mm) | Active (High Demand) | `STM32H743VGT6` (Pin-to-Pin Drop-In), `STM32H753VIT6` (Pin-to-Pin Drop-In) |
+| [`STM32F103C8T6`](https://chipalternatives.com/part/stm32f103c8t6/) | STMicroelectronics | LQFP-48 (7x7mm) | Active (High Demand) | `STM32F103CBT6` (Pin-to-Pin Drop-In), `GD32F103C8T6` (Pin-to-Pin Drop-In), `APM32F103C8T6` (Pin-to-Pin Drop-In) |
+| [`TMS320F28335PGFA`](https://chipalternatives.com/part/tms320f28335pgfa/) | Texas Instruments | LQFP-176 (24x24mm) | Active (High Demand) | `TMS320F28335PGFS` (Pin-to-Pin Drop-In), `TMS320F28335ZJZ` (Functional Equivalent), `TMS320F28377SPZPT` (Next-Gen Migration) |
+| [`TPS54331DR`](https://chipalternatives.com/part/tps54331dr/) | Texas Instruments | SOIC-8 | Active (High Demand) | `TPS54331DDA` (Pin-to-Pin Drop-In), `MP1584EN-LF-Z` (Functional Equivalent), `TPS54302DDCR` (Next-Gen Migration) |
+| [`UC3525ADWTR`](https://chipalternatives.com/part/uc3525adwtr/) | Texas Instruments | SOIC-16W | NRND | `SG3525ADWR2G` (Pin-to-Pin Drop-In), `UC2525ADWTR` (Pin-to-Pin Drop-In) |
+| [`UCC21750QDWRQ1`](https://chipalternatives.com/part/ucc21750qdwrq1/) | Texas Instruments | SOIC-16W (DW) | Automotive AEC-Q100 | `UCC21750DWR` (Pin-to-Pin Drop-In), `UCC21710QDWRQ1` (Pin-to-Pin Drop-In) |
+
+*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 97 cross-reference pairs, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
+
+---
+
+## Engineering & Anti-Counterfeit Guides
+
+- [How to Read Date Codes & Spot Remarked STM32 and TI Chips](https://chipalternatives.com/blog/how-to-read-date-codes-spot-remarked-stm32-ti-chips/)
+- [STM32F407VGT6 vs STM32H743VIT6: Spec Comparison & Pin-to-Pin Alternatives](https://chipalternatives.com/blog/stm32f407vgt6-vs-stm32h743vit6-alternatives-guide/)
+- [2026 Lead Time Update: Xilinx FPGAs, NXP S32K & Infineon AURIX](https://chipalternatives.com/blog/2026-fpga-automotive-mcu-lead-time-update/)
+- [NRND CAN Transceiver Migration: MCP2551-I/SN & TJA1050T Alternatives](https://chipalternatives.com/blog/can-transceiver-migration-mcp2551-tja1050-alternatives/)
+- [Obsolete & EOL IC Sourcing Playbook: TLK110PT, DAC7724NB & UC3525](https://chipalternatives.com/blog/obsolete-ic-sourcing-tlk110pt-dac7724nb-uc3525/)
+
+---
+
+## Need Verified Original Stock or Drop-In Alternatives?
+
+- **Online RFQ / BOM Upload:** [https://chipalternatives.com/rfq/](https://chipalternatives.com/rfq/)
+- **Direct Email:** `sales@chipalternatives.com`
+- **WhatsApp (2-Hour Quote):** `+86 15738188089`
+- **Verification Standard:** Real lot, factory reel/tray label, and top-marking photos sent before payment; optional third-party lab inspection (visual, X-ray, XRF, decapsulation); no fixed MOQ; DHL/FedEx/UPS worldwide dispatch.
+
+*Disclaimer: Always verify final electrical, timing, and footprint parameters against the latest official manufacturer datasheet prior to PCB production.*
