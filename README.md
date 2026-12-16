@@ -2,7 +2,7 @@
 
 Maintained by **[ChipAlternatives](https://chipalternatives.com)** — an independent semiconductor sourcing and IC cross-reference desk in Shenzhen, China.
 
-This repository provides a clean, machine-readable CSV dataset (**41 core IC families · 97 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, and Micron**.
+This repository provides a clean, machine-readable CSV dataset (**64 core IC families · 166 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, onsemi, Skyworks, and Micron**.
 
 > **Full Interactive Search, Detailed Migration Checklists & BOM Quoting:**
 > 👉 [https://chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/)
@@ -39,12 +39,15 @@ This repository provides a clean, machine-readable CSV dataset (**41 core IC fam
 | [`UC3525ADWTR`](https://chipalternatives.com/part/uc3525adwtr/) | Texas Instruments | SOIC-16W | NRND | `SG3525ADWR2G` (Pin-to-Pin Drop-In), `UC2525ADWTR` (Pin-to-Pin Drop-In) |
 | [`UCC21750QDWRQ1`](https://chipalternatives.com/part/ucc21750qdwrq1/) | Texas Instruments | SOIC-16W (DW) | Automotive AEC-Q100 | `UCC21750DWR` (Pin-to-Pin Drop-In), `UCC21710QDWRQ1` (Pin-to-Pin Drop-In) |
 
-*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 97 cross-reference pairs, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
+*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 166 cross-reference pairs across 64 core IC families, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
 
 ---
 
 ## Engineering & Anti-Counterfeit Guides
 
+- [NXP S32K144 vs S32K312: Automotive MCU Migration & Shortage Alternatives](https://chipalternatives.com/blog/nxp-s32k144-vs-s32k312-automotive-mcu-migration/)
+- [XC7Z020-2CLG400I vs XC7Z020-1CLG400C: Speed Grade, Timing & Sourcing Guide](https://chipalternatives.com/blog/xc7z020-2clg400i-vs-xc7z020-1clg400c-speed-grade-guide/)
+- [2026 Obsolete & NRND Industrial IC List: Top 15 Hard-to-Find TI & NXP Parts](https://chipalternatives.com/blog/2026-obsolete-nrnd-industrial-ic-list-ti-nxp-parts/)
 - [How to Read Date Codes & Spot Remarked STM32 and TI Chips](https://chipalternatives.com/blog/how-to-read-date-codes-spot-remarked-stm32-ti-chips/)
 - [STM32F407VGT6 vs STM32H743VIT6: Spec Comparison & Pin-to-Pin Alternatives](https://chipalternatives.com/blog/stm32f407vgt6-vs-stm32h743vit6-alternatives-guide/)
 - [2026 Lead Time Update: Xilinx FPGAs, NXP S32K & Infineon AURIX](https://chipalternatives.com/blog/2026-fpga-automotive-mcu-lead-time-update/)
