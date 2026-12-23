@@ -2,7 +2,7 @@
 
 Maintained by **[ChipAlternatives](https://chipalternatives.com)** — an independent semiconductor sourcing and IC cross-reference desk in Shenzhen, China.
 
-This repository provides a clean, machine-readable CSV dataset (**80 core IC families · 218 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, onsemi, Skyworks, and Micron**.
+This repository provides a clean, machine-readable CSV dataset (**112 core IC families · 315 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, onsemi, Skyworks, and Micron**.
 
 > **Full Interactive Search, Detailed Migration Checklists & BOM Quoting:**
 > 👉 [https://chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/)
@@ -39,12 +39,27 @@ This repository provides a clean, machine-readable CSV dataset (**80 core IC fam
 | [`UC3525ADWTR`](https://chipalternatives.com/part/uc3525adwtr/) | Texas Instruments | SOIC-16W | NRND | `SG3525ADWR2G` (Pin-to-Pin Drop-In), `UC2525ADWTR` (Pin-to-Pin Drop-In) |
 | [`UCC21750QDWRQ1`](https://chipalternatives.com/part/ucc21750qdwrq1/) | Texas Instruments | SOIC-16W (DW) | Automotive AEC-Q100 | `UCC21750DWR` (Pin-to-Pin Drop-In), `UCC21710QDWRQ1` (Pin-to-Pin Drop-In) |
 
-*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 218 cross-reference pairs across 80 core IC families, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
+| [`GD32F103C8T6`](https://chipalternatives.com/part/gd32f103c8t6/) | GigaDevice | LQFP-48 (7x7mm) | Active (High Demand) | `STM32F103C8T6` (Pin-to-Pin Drop-In), `APM32F103C8T6` (Pin-to-Pin Drop-In), `GD32F103CBT6` (Pin-to-Pin Drop-In) |
+| [`APM32F103C8T6`](https://chipalternatives.com/part/apm32f103c8t6/) | Geehy Semiconductor | LQFP-48 (7x7mm) | Active (High Demand) | `STM32F103C8T6` (Pin-to-Pin Drop-In), `GD32F103C8T6` (Pin-to-Pin Drop-In), `APM32F103CBT6` (Pin-to-Pin Drop-In) |
+| [`TPS65941212RWERQ1`](https://chipalternatives.com/part/tps65941212rwerq1/) | Texas Instruments | VQFN-56 (8x8mm) | Automotive AEC-Q100 | `TPS65941111RWERQ1` (Functional Replacement), `TPS65940400RWERQ1` (Functional Replacement) |
+| [`DRV8353RSRGZRQ1`](https://chipalternatives.com/part/drv8353rsrgzrq1/) | Texas Instruments | VQFN-48 (7x7mm) | Automotive AEC-Q100 | `DRV8353RSRGZR` (Pin-to-Pin Drop-In), `DRV8353HSRGZRQ1` (Functional Equivalent) |
+| [`PCF8574AT/3,518`](https://chipalternatives.com/part/pcf8574at-3-518/) | NXP Semiconductors | SO-16 Wide (7.5mm) | Obsolete / EOL | `PCF8574ADWR` (Pin-to-Pin Drop-In), `PCA9534ADWR` (Next-Gen Migration), `PCF8574T/3,518` (Pin-to-Pin Drop-In) |
+| [`DS1232LPS-2+`](https://chipalternatives.com/part/ds1232lps-2/) | Analog Devices / Maxim | 8-SOIC (3.9mm) | Obsolete / EOL | `TC1232EOA` (Pin-to-Pin Drop-In), `TC1232COA` (Pin-to-Pin Drop-In) |
+| [`MPC5554MZP132`](https://chipalternatives.com/part/mpc5554mzp132/) | NXP Semiconductors | 416-PBGA (SnPb) | NRND / Legacy | `MPC5554MVR132` (Pin-to-Pin Drop-In), `MPC5567MZP132` (Functional Replacement), `MPC5567MVR132` (Functional Replacement) |
+| [`ADBMS1818ASWZ`](https://chipalternatives.com/part/adbms1818aswz/) | Analog Devices | 64-LQFP-EP (10x10mm) | Active (High Demand) | `LTC6813HG-1#PBF` (Pin-to-Pin Drop-In), `ADBMS1818CSWZ` (Pin-to-Pin Drop-In) |
+| [`UCC28950QPWRQ1`](https://chipalternatives.com/part/ucc28950qpwrq1/) | Texas Instruments | 24-TSSOP (PW) | Automotive AEC-Q100 | `UCC28951QPWRQ1` (Pin-to-Pin Drop-In), `UCC28950PWR` (Pin-to-Pin Drop-In) |
+| [`XC7K160T-2FBG676I`](https://chipalternatives.com/part/xc7k160t-2fbg676i/) | AMD Xilinx | 676-FCBGA (27x27mm) | Active (Long Lead Time) | `XC7K160T-2FFG676I` (Pin-to-Pin Drop-In), `XC7K160T-L2FBG676I` (Pin-to-Pin Drop-In), `XC7K325T-2FBG676I` (Pin-to-Pin Drop-In) |
+| [`ADMV1014ACCZ`](https://chipalternatives.com/part/admv1014accz/) | Analog Devices | 32-LGA (5x5mm) | Active (Long Lead Time) | `ADMV1014ACCZ-R7` (Pin-to-Pin Drop-In), `ADMV1455BBCZ` (Next-Gen Migration) |
+| [`OPA2156IDR`](https://chipalternatives.com/part/opa2156idr/) | Texas Instruments | 8-SOIC (D) | Active (High Demand) | `OPA1656IDR` (Pin-to-Pin Drop-In), `OPA2172IDR` (Pin-to-Pin Drop-In), `OPA2134UA` (Pin-to-Pin Drop-In) |
+
+*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 315 cross-reference pairs across 112 core IC families, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
 
 ---
 
 ## Engineering & Anti-Counterfeit Guides
 
+- [STM32F103C8T6 Alternatives in 2026: Comparing ST Supersets vs GD32 & APM32](https://chipalternatives.com/blog/stm32f103c8t6-alternatives-2026-st-supersets-gd32-apm32/)
+- [Pin-to-Pin Alternatives for TI ISO7760FDWR & ISO1042QDWRQ1 Isolated ICs](https://chipalternatives.com/blog/pin-to-pin-alternatives-iso7760fdwr-iso1042qdwrq1-isolation/)
 - [Infineon AURIX TC275 & CoolMOS IPW60R041P7: Industrial & EV Sourcing Alternatives](https://chipalternatives.com/blog/infineon-aurix-tc275-coolmos-ipw60r041p7-alternatives/)
 - [NXP S32K144 vs S32K312: Automotive MCU Migration & Shortage Alternatives](https://chipalternatives.com/blog/nxp-s32k144-vs-s32k312-automotive-mcu-migration/)
 - [XC7Z020-2CLG400I vs XC7Z020-1CLG400C: Speed Grade, Timing & Sourcing Guide](https://chipalternatives.com/blog/xc7z020-2clg400i-vs-xc7z020-1clg400c-speed-grade-guide/)
