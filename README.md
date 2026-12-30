@@ -2,7 +2,7 @@
 
 Maintained by **[ChipAlternatives](https://chipalternatives.com)** — an independent semiconductor sourcing and IC cross-reference desk in Shenzhen, China.
 
-This repository provides a clean, machine-readable CSV dataset (**112 core IC families · 315 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, onsemi, Skyworks, and Micron**.
+This repository provides a clean, machine-readable CSV dataset (**160 core IC families · 438 verified cross-reference pairs**) covering high-demand, long-lead-time, obsolete (EOL), NRND, and automotive AEC-Q100 (`-Q1`) semiconductors from **Texas Instruments, STMicroelectronics, AMD Xilinx, NXP, Infineon, Analog Devices, Microchip, Intel Altera, onsemi, Skyworks, and Micron**.
 
 > **Full Interactive Search, Detailed Migration Checklists & BOM Quoting:**
 > 👉 [https://chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/)
@@ -52,7 +52,16 @@ This repository provides a clean, machine-readable CSV dataset (**112 core IC fa
 | [`ADMV1014ACCZ`](https://chipalternatives.com/part/admv1014accz/) | Analog Devices | 32-LGA (5x5mm) | Active (Long Lead Time) | `ADMV1014ACCZ-R7` (Pin-to-Pin Drop-In), `ADMV1455BBCZ` (Next-Gen Migration) |
 | [`OPA2156IDR`](https://chipalternatives.com/part/opa2156idr/) | Texas Instruments | 8-SOIC (D) | Active (High Demand) | `OPA1656IDR` (Pin-to-Pin Drop-In), `OPA2172IDR` (Pin-to-Pin Drop-In), `OPA2134UA` (Pin-to-Pin Drop-In) |
 
-*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 315 cross-reference pairs across 112 core IC families, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
+| [`AD7874ARZ`](https://chipalternatives.com/part/ad7874arz/) | Analog Devices | 28-SOIC Wide (300 mil) | Obsolete (EOL) | `AD7874BRZ` (Pin-to-Pin Drop-In), `AD7874ANZ` (Functional Equivalent) |
+| [`MAX197BCWI+`](https://chipalternatives.com/part/max197bcwi/) | Analog Devices / Maxim | 28-SOIC Wide (300 mil) | NRND / Legacy Support | `MAX197ACWI+` (Pin-to-Pin Drop-In), `MAX197BEWI+` (Pin-to-Pin Drop-In), `MAX197AEWI+` (Pin-to-Pin Drop-In) |
+| [`MC68HC11F1CFN4`](https://chipalternatives.com/part/mc68hc11f1cfn4/) | NXP Semiconductors | 68-PLCC (FN, 25x25mm) | Obsolete (EOL) | `MC68HC11F1VFN4` (Pin-to-Pin Drop-In), `MC68HC11F1CFN3` (Pin-to-Pin Drop-In) |
+| [`SAK-TC387QP-160F300S`](https://chipalternatives.com/part/sak-tc387qp-160f300s/) | Infineon Technologies | PG-LFBGA-292 (19x19mm) | Automotive AEC-Q100 | `TC387QP160F300SAEKXUMA1` (Pin-to-Pin Drop-In), `SAK-TC397XP-256F300S` (Functional Equivalent) |
+| [`ISO5852SQDWRQ1`](https://chipalternatives.com/part/iso5852sqdwrq1/) | Texas Instruments | 16-SOIC Wide (>8mm Creepage) | Automotive AEC-Q100 | `ISO5852SDWR` (Pin-to-Pin Drop-In), `UCC21750QDWRQ1` (Next-Gen Migration) |
+| [`5CSXFC6D6F31I7N`](https://chipalternatives.com/part/5csxfc6d6f31i7n/) | Intel Altera | 896-FBGA (31x31mm) | Active (Long Lead Time) | `5CSXFC6D6F31C7N` (Pin-to-Pin Drop-In), `5CSXFC5D6F31I7N` (Pin-to-Pin Drop-In) |
+| [`1ED020I12-F2`](https://chipalternatives.com/part/1ed020i12-f2/) | Infineon Technologies | PG-DSO-16-15 (300 mil) | Active (High Demand) | `1ED020I12-B2` (Pin-to-Pin Drop-In), `1ED020I12-FT` (Pin-to-Pin Footprint Match), `1ED020I12FA2` (Functional Equivalent) |
+| [`XCZU5EV-2FBVB900I`](https://chipalternatives.com/part/xczu5ev-2fbvb900i/) | AMD Xilinx | FBVB900 (31x31mm, 900-FCBGA) | Active (Long Lead Time) | `XCZU5EV-1FBVB900I` (Pin-to-Pin Drop-In), `XCZU5EV-2FBVB900E` (Pin-to-Pin Drop-In), `XCZU4EV-2FBVB900I` (Pin-to-Pin Drop-In) |
+
+*See [`ic-cross-reference-list.csv`](./ic-cross-reference-list.csv) for all 438 cross-reference pairs across 160 core IC families, or browse the live filterable directory at [chipalternatives.com/alternatives/](https://chipalternatives.com/alternatives/).*
 
 ---
 
